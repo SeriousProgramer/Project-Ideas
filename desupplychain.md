@@ -1,0 +1,1 @@
+explore how to minimize the control the global supply chain has over ones life by buying secondhand, avoiding unecessary purchases and buying things for life.
